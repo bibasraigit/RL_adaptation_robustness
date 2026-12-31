@@ -1,0 +1,88 @@
+{
+  "quick_test": false,
+  "train_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "eval_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "nominal_train_steps_requested": 40000,
+  "adapt_steps_requested_per_stage": 20000,
+  "randomized_train_steps_requested": 40000,
+  "n_envs": 4,
+  "scenarios": {
+    "nominal": {
+      "gravity": 9.8,
+      "length": 0.5,
+      "obs_noise": 0.0
+    },
+    "high_gravity": {
+      "gravity": 14.0,
+      "length": 0.5,
+      "obs_noise": 0.0
+    },
+    "long_pole": {
+      "gravity": 9.8,
+      "length": 0.7,
+      "obs_noise": 0.0
+    },
+    "sensor_noise": {
+      "gravity": 9.8,
+      "length": 0.5,
+      "obs_noise": 0.05
+    }
+  },
+  "adaptation_order": [
+    "high_gravity",
+    "sensor_noise",
+    "long_pole"
+  ],
+  "ppo_kwargs": {
+    "n_steps": 256,
+    "batch_size": 128,
+    "n_epochs": 5,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.0,
+    "verbose": 0,
+    "device": "cpu"
+  },
+  "caveats": [
+    "CartPole only",
+    "Fixed adaptation order",
+    "Physics-only domain randomization",
+    "Fine-tuning adds training steps; it is not compute-matched to frozen policy"
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
