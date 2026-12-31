@@ -1,0 +1,2 @@
+environment,algorithm,training_episodes,evaluation_episodes,mean_reward,std_reward,best_reward,worst_reward,mean_steps
+LunarLander-v3,REINFORCE,2740,20,192.63403531937192,56.11190153409083,240.7380909137292,35.01549722702197,557.95

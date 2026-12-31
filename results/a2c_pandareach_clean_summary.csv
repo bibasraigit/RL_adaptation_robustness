@@ -1,0 +1,2 @@
+environment,algorithm,training_timesteps,evaluation_episodes,noise_std,mean_reward,std_reward,success_rate,mean_final_distance,mean_steps
+PandaReachDense-v3,A2C,1000000,20,0.0,-0.25696211950853465,0.1399768083277655,1.0,0.028547609690576792,3.0

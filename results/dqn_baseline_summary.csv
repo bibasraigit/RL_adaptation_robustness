@@ -1,0 +1,2 @@
+environment,algorithm,training_timesteps,evaluation_episodes,mean_reward,std_reward,best_reward,worst_reward,mean_steps
+LunarLander-v3,DQN,500000,20,245.91853774524935,82.52681921466115,316.5251521759209,30.350470523658572,296.45

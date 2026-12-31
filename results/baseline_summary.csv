@@ -1,0 +1,2 @@
+environment,algorithm,training_timesteps,evaluation_episodes,mean_reward,std_reward,best_reward,worst_reward
+LunarLander-v3,PPO,1000000,20,273.5927618293314,19.924848765109274,307.33794568710346,239.68016706729816
